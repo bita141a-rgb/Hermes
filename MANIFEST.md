@@ -1,8 +1,8 @@
 # Hermes Backup Manifest
 
-- **Last Backup:** 2026-08-26 00:00:44 UTC
+- **Last Backup:** 2026-08-27 00:00:04 UTC
 - **Hostname:** b447d1d4c875
-- **Backup File:** hermes_backup_2026-08-26_00-00-43.tar.gz
+- **Backup File:** hermes_backup_2026-08-27_00-00-03.tar.gz
 
 ## Contents
 - memories/ (USER.md, memory files)
